@@ -1,6 +1,6 @@
 # RAG Streamlit Application
 
-A Retrieval-Augmented Generation (RAG) chatbot built with Streamlit and Google Cloud Vertex AI that provides intelligent responses using your knowledge base.
+A Retrieval-Augmented Generation (RAG) chatbot built with Streamlit and N8N that provides intelligent responses using your knowledge base.
 
 ## Features
 
